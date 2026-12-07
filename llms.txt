@@ -8,6 +8,7 @@ Facts (from the App Store listing, checked 2026-11-13):
 - Version: 2.1.0
 - Price: free, no ads
 - Devices: iPhone and iPad (iOS 17 or later), Mac (macOS 14 or later), Apple Watch (watchOS 10 or later, comes with the iPhone app)
+- Widgets: today's couplet on the Home Screen and Lock Screen, a Fal-e Hafez widget and a continue reading widget. On Apple Watch, today's couplet on the watch face.
 - Languages: Persian and English interface. The poems are always in Persian
 - Poems, couplet meanings and recitations come from Ganjoor (https://ganjoor.net), the free library of Persian poetry. Every reciter is credited
 - Offline: poems you have opened and your bookmarks work offline
